@@ -1,2 +1,2 @@
-# sohba-akademy
+# sohba-academy
 SOHBA Zentrum – Interactive Plattform
